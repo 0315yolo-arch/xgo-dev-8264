@@ -1,0 +1,14 @@
+{
+  "name": "X-GEAR ONLINE",
+  "short_name": "X-GEAR",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "lang": "ja",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    {"src": "./assets/common/app_icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./assets/common/app_icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

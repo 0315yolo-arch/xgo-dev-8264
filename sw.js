@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'xgear-shell:' + scope + ':';
-const cacheName = prefix + '0.5.5';
+const cacheName = prefix + '0.5.6';
 const shell = new URL('./index.html', scope).href;
 
 self.addEventListener('install', event => {

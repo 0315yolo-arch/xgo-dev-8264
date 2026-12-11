@@ -5,7 +5,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="./assets/common/app_icon-180.png">
 <link rel="icon" href="./assets/common/app_icon-192.png">
-<title>X-GEAR v0.5.5</title><style> *{box-sizing:border-box}body{background:#17191d;color:#eee;font:15px system-ui;margin:auto;max-width:1000px;padding:16px}h1{letter-spacing:.15em}button,select{background:#30353e;color:#fff;border:1px solid #78818c;padding:10px;border-radius:4px;font:inherit;cursor:pointer}button:disabled{opacity:.35;cursor:default}button:hover:not(:disabled){background:#4c5663}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}.gear{text-align:left;min-height:90px;border-left:5px solid #aaa}.I{border-left-color:#e77b75}.S{border-left-color:#78aee9}.P{border-left-color:#e6c17a}.panel{border:1px solid #555;padding:14px;margin:12px 0;background:#22262c}.muted{color:#aeb7c3} .score{font-size:24px;font-weight:bold}small{display:block}h2{font-size:18px}button{margin:3px} .battle{display:grid;grid-template-columns:1fr 1fr;gap:8px} .battle>div{padding:12px;border:1px solid #777;overflow-wrap:anywhere} body{max-width:1100px;padding:8px;background:#08090b}h1{font-size:20px;margin:5px 0}.hud{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#20242a}.hud b{font-size:24px}.mat{position:relative;width:100%;aspect-ratio:1600/954;background:#24282c url('assets/board/playmat.png') center/100% 100% no-repeat;overflow:hidden}.placed{position:absolute;width:10.5%;aspect-ratio:842/1228;transform:translate(-50%,-50%) rotate(var(--rot));cursor:pointer;filter:drop-shadow(0 3px 3px #0009)}.art{display:block;position:relative;aspect-ratio:842/1228;background:#282b30;border-radius:5%;overflow:hidden}.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}.missing{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:clamp(7px,1.2vw,14px);padding:3px}.placed .art{background:transparent}.tokens{position:absolute;display:flex;transform:translate(-50%,-50%);width:12%;flex-wrap:wrap}.tokens img{width:33%;filter:drop-shadow(0 0 3px white)}.tokens .spent{opacity:.2;filter:grayscale(1)}.hand,.enemyhand{display:flex;justify-content:center;gap:5px;align-items:center}.enemyhand .art{width:4%;transform:rotate(180deg)}.handcard{width:15%;max-width:110px;text-align:center}.handcard button:first-child{padding:0;width:100%;margin:0;border:0;background:none}.handcard button:disabled{opacity:1}.handcard.selected{transform:translateY(-8px);filter:drop-shadow(0 0 5px cyan)}.detail{font-size:10px;padding:2px 8px}.command{text-align:center;min-height:70px;padding:6px;background:#181c22}.command strong{font-size:20px}.gear .art{width:65px;float:left;margin-right:8px}.reveal{animation:flip .45s ease-out}.setcard{animation:arrive .25s ease-out}.arrive{animation:arrive .35s ease-out}@keyframes flip{from{transform:translate(-50%,-50%) rotate(var(--rot)) scaleX(.05)}to{transform:translate(-50%,-50%) rotate(var(--rot)) scaleX(1)}}@keyframes arrive{from{opacity:.2;transform:translate(-50%,-30%) rotate(var(--rot)) scale(.8)}to{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot))}}dialog{background:#15171b;color:white;border:1px solid #777;text-align:center;width:min(85vw,360px)}dialog::backdrop{background:#000b}dialog .art{width:100%}.tokens{width:3.5%;flex-direction:column;flex-wrap:nowrap;gap:2px}.tokens img{width:100%}.handcard{width:14%;max-width: min(110px, 12vh)}.handcard .art{width:100%}.handcard:hover{translate:0 -3px}.handcard .detail{margin:0}.mat{max-width: min(100%, 105vh);margin:auto}.command{min-height:54px;padding:3px}.command button{padding:5px 12px}.hud{padding:3px}.enemyhand .art{width:2.8%}dialog{max-height:94vh;width:min(85vw, 52vh);padding:8px}dialog .art{max-height:76vh} .placed.win{filter:drop-shadow(0 0 9px #ffe18a)}.placed.lose{filter:brightness(.55)}.resulttag{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%) rotate(var(--rot));background:#111e;color:white;font-weight:900;padding:4px 8px;white-space:nowrap;font-size:clamp(9px,1.5vw,20px)}.win .resulttag{background:#f5d477;color:#17120a}.dicebadge{position:absolute;z-index:5;left:50%;top:15%;transform:translateX(-50%) rotate(var(--rot));background:#eee;color:#111;padding:4px;border-radius:5px;font-size:clamp(12px,2vw,26px);font-weight:bold;white-space:nowrap}.dicebadge.rolling{animation:shake .12s infinite}@keyframes shake{50%{translate:4px 0}} .placed{transition:none} .art img{background:#282b30}.placed .art img{background:transparent}body:has(.arena){max-width:none;padding:0;overflow:hidden}body:has(.arena)>h1{display:none}.arena{position:relative;height:100dvh;overflow:hidden;background:#08090b}.arena .mat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100vw,167.7dvh);max-width:none;aspect-ratio:1600/954}.arena .hud{position:absolute;z-index:5;top:0;left:0;right:0;background:#14181caa}.arena .enemyhand{position:absolute;z-index:4;top:38px;left:0;right:0;pointer-events:none}.arena .enemyhand .art{width:min(4vw,5vh)}.arena .command{position:absolute;z-index:6;bottom:19%;left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;background:#181c22dd;border-radius:6px;min-height:0}.arena .hand{position:absolute;z-index:8;bottom:0;left:50%;transform:translateX(-50%);width:max-content;max-width:100vw;gap:0;padding:12px 30px 0;align-items:end}.arena .handcard{width:min(15vw,17vh);max-width:none;margin-left:-4vh;transition:margin .18s,translate .18s,width .18s;translate:0 42%;flex-shrink:0}.arena .handcard:first-child{margin-left:0}.arena.hand-openable .hand:hover .handcard,.arena.hand-openable .hand.touch-open .handcard,.arena.dragging .hand .handcard{margin-left:3px;translate:0 0;width:min(15vw,20vh)}.arena .handcard.selected{translate:0 -10%;transform:none}.arena.hand-openable .handcard:hover{translate:0 -8% !important}.arena .handcard .detail{position:absolute;bottom:3px;right:3px;opacity:0}.arena.hand-openable .hand:hover .detail,.arena.hand-openable .hand.touch-open .detail{opacity:1}.arena .tokens{width:4.5%;transform:translateX(-50%);gap:2px}.arena .tokens[style*="34%"]{transform:translate(-50%,-100%);flex-direction:column-reverse}.arena>details,.arena>button{position:absolute;z-index:9;left:5px;bottom:5px}.arena>details{bottom:45px;background:#15171bee;max-height:60vh;overflow:auto}.arena>button:last-child{left:auto;right:5px}.dropzone{display:none;position:absolute;z-index:12;left:48%;top:49%;width:14%;height:24%;border:2px dashed #9ff;background:#152d39dd;place-items:center;font-weight:bold}.dragging .dropzone{display:grid}.dragging.shieldable .dropzone{height:12%}.dragging.shieldable .shielddrop{display:grid;top:61%}.dragging:not(.shieldable) .shielddrop{display:none}.arena .handcard button:first-child{cursor:grab}.arena .handcard button:first-child:active{cursor:grabbing}@media(max-width:700px){.arena .hud b{font-size:16px}.arena .command strong{font-size:14px}.arena .command button{font-size:12px}.arena .hand{padding-inline:5px}.arena .handcard{margin-left:-2vw}.arena .handcard .detail{opacity:1}}
+<title>X-GEAR v0.5.6</title><style> *{box-sizing:border-box}body{background:#17191d;color:#eee;font:15px system-ui;margin:auto;max-width:1000px;padding:16px}h1{letter-spacing:.15em}button,select{background:#30353e;color:#fff;border:1px solid #78818c;padding:10px;border-radius:4px;font:inherit;cursor:pointer}button:disabled{opacity:.35;cursor:default}button:hover:not(:disabled){background:#4c5663}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}.gear{text-align:left;min-height:90px;border-left:5px solid #aaa}.I{border-left-color:#e77b75}.S{border-left-color:#78aee9}.P{border-left-color:#e6c17a}.panel{border:1px solid #555;padding:14px;margin:12px 0;background:#22262c}.muted{color:#aeb7c3} .score{font-size:24px;font-weight:bold}small{display:block}h2{font-size:18px}button{margin:3px} .battle{display:grid;grid-template-columns:1fr 1fr;gap:8px} .battle>div{padding:12px;border:1px solid #777;overflow-wrap:anywhere} body{max-width:1100px;padding:8px;background:#08090b}h1{font-size:20px;margin:5px 0}.hud{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#20242a}.hud b{font-size:24px}.mat{position:relative;width:100%;aspect-ratio:1600/954;background:#24282c url('assets/board/playmat.png') center/100% 100% no-repeat;overflow:hidden}.placed{position:absolute;width:10.5%;aspect-ratio:842/1228;transform:translate(-50%,-50%) rotate(var(--rot));cursor:pointer;filter:drop-shadow(0 3px 3px #0009)}.art{display:block;position:relative;aspect-ratio:842/1228;background:#282b30;border-radius:5%;overflow:hidden}.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}.missing{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:clamp(7px,1.2vw,14px);padding:3px}.placed .art{background:transparent}.tokens{position:absolute;display:flex;transform:translate(-50%,-50%);width:12%;flex-wrap:wrap}.tokens img{width:33%;filter:drop-shadow(0 0 3px white)}.tokens .spent{opacity:.2;filter:grayscale(1)}.hand,.enemyhand{display:flex;justify-content:center;gap:5px;align-items:center}.enemyhand .art{width:4%;transform:rotate(180deg)}.handcard{width:15%;max-width:110px;text-align:center}.handcard button:first-child{padding:0;width:100%;margin:0;border:0;background:none}.handcard button:disabled{opacity:1}.handcard.selected{transform:translateY(-8px);filter:drop-shadow(0 0 5px cyan)}.detail{font-size:10px;padding:2px 8px}.command{text-align:center;min-height:70px;padding:6px;background:#181c22}.command strong{font-size:20px}.gear .art{width:65px;float:left;margin-right:8px}.reveal{animation:flip .45s ease-out}.setcard{animation:arrive .25s ease-out}.arrive{animation:arrive .35s ease-out}@keyframes flip{from{transform:translate(-50%,-50%) rotate(var(--rot)) scaleX(.05)}to{transform:translate(-50%,-50%) rotate(var(--rot)) scaleX(1)}}@keyframes arrive{from{opacity:.2;transform:translate(-50%,-30%) rotate(var(--rot)) scale(.8)}to{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot))}}dialog{background:#15171b;color:white;border:1px solid #777;text-align:center;width:min(85vw,360px)}dialog::backdrop{background:#000b}dialog .art{width:100%}.tokens{width:3.5%;flex-direction:column;flex-wrap:nowrap;gap:2px}.tokens img{width:100%}.handcard{width:14%;max-width: min(110px, 12vh)}.handcard .art{width:100%}.handcard:hover{translate:0 -3px}.handcard .detail{margin:0}.mat{max-width: min(100%, 105vh);margin:auto}.command{min-height:54px;padding:3px}.command button{padding:5px 12px}.hud{padding:3px}.enemyhand .art{width:2.8%}dialog{max-height:94vh;width:min(85vw, 52vh);padding:8px}dialog .art{max-height:76vh} .placed.win{filter:drop-shadow(0 0 9px #ffe18a)}.placed.lose{filter:brightness(.55)}.resulttag{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%) rotate(var(--rot));background:#111e;color:white;font-weight:900;padding:4px 8px;white-space:nowrap;font-size:clamp(9px,1.5vw,20px)}.win .resulttag{background:#f5d477;color:#17120a}.dicebadge{position:absolute;z-index:5;left:50%;top:15%;transform:translateX(-50%) rotate(var(--rot));background:#eee;color:#111;padding:4px;border-radius:5px;font-size:clamp(12px,2vw,26px);font-weight:bold;white-space:nowrap}.dicebadge.rolling{animation:shake .12s infinite}@keyframes shake{50%{translate:4px 0}} .placed{transition:none} .art img{background:#282b30}.placed .art img{background:transparent}body:has(.arena){max-width:none;padding:0;overflow:hidden}body:has(.arena)>h1{display:none}.arena{position:relative;height:100dvh;overflow:hidden;background:#08090b}.arena .mat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100vw,167.7dvh);max-width:none;aspect-ratio:1600/954}.arena .hud{position:absolute;z-index:5;top:0;left:0;right:0;background:#14181caa}.arena .enemyhand{position:absolute;z-index:4;top:38px;left:0;right:0;pointer-events:none}.arena .enemyhand .art{width:min(4vw,5vh)}.arena .command{position:absolute;z-index:6;bottom:19%;left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;background:#181c22dd;border-radius:6px;min-height:0}.arena .hand{position:absolute;z-index:8;bottom:0;left:50%;transform:translateX(-50%);width:max-content;max-width:100vw;gap:0;padding:12px 30px 0;align-items:end}.arena .handcard{width:min(15vw,17vh);max-width:none;margin-left:-4vh;transition:margin .18s,translate .18s,width .18s;translate:0 42%;flex-shrink:0}.arena .handcard:first-child{margin-left:0}.arena.hand-openable .hand:hover .handcard,.arena.hand-openable .hand.touch-open .handcard,.arena.dragging .hand .handcard{margin-left:3px;translate:0 0;width:min(15vw,20vh)}.arena .handcard.selected{translate:0 -10%;transform:none}.arena.hand-openable .handcard:hover{translate:0 -8% !important}.arena .handcard .detail{position:absolute;bottom:3px;right:3px;opacity:0}.arena.hand-openable .hand:hover .detail,.arena.hand-openable .hand.touch-open .detail{opacity:1}.arena .tokens{width:4.5%;transform:translateX(-50%);gap:2px}.arena .tokens[style*="34%"]{transform:translate(-50%,-100%);flex-direction:column-reverse}.arena>details,.arena>button{position:absolute;z-index:9;left:5px;bottom:5px}.arena>details{bottom:45px;background:#15171bee;max-height:60vh;overflow:auto}.arena>button:last-child{left:auto;right:5px}.dropzone{display:none;position:absolute;z-index:12;left:48%;top:49%;width:14%;height:24%;border:2px dashed #9ff;background:#152d39dd;place-items:center;font-weight:bold}.dragging .dropzone{display:grid}.dragging.shieldable .dropzone{height:12%}.dragging.shieldable .shielddrop{display:grid;top:61%}.dragging:not(.shieldable) .shielddrop{display:none}.arena .handcard button:first-child{cursor:grab}.arena .handcard button:first-child:active{cursor:grabbing}@media(max-width:700px){.arena .hud b{font-size:16px}.arena .command strong{font-size:14px}.arena .command button{font-size:12px}.arena .hand{padding-inline:5px}.arena .handcard{margin-left:-2vw}.arena .handcard .detail{opacity:1}}
 .arena .command{z-index:12}
 .arena.hand-locked:not(.dragging) .handcard{translate:0 42%;width:min(15vw,17vh)}
 .arena.hand-locked:not(.dragging) .handcard.selected{translate:0 28%}
@@ -275,7 +275,112 @@ img{-webkit-user-drag:none}
   .builder .start-battle{flex:1 0 auto}
 }
 @media(prefers-reduced-motion:reduce){.arena .command:not(.choosecommand){animation:none}}
-</style></head><body><h1>X-GEAR <small class="muted">ONLINE / v0.5.5 — LOCAL TEST</small></h1><main id="app"></main><aside id="rotate-message" role="status">端末を縦向きに戻すと続けられます。</aside><script>
+/* The command overlay lives inside the mat and never contributes to grid sizing. */
+.arena{
+  --hand-height:clamp(91px,20dvh,181px);
+  grid-template-rows:28px 28px minmax(0,1fr) var(--hand-height) 34px;
+  grid-template-areas:"cpu hud player" "cpu enemy player" "cpu mat player"
+    "hand hand hand" "tools tools tools";
+  width:min(100%,calc(max(340px,(100dvh - var(--hand-height) - 108px) * 1.677) + 2 * var(--side) + 44px));
+}
+.arena.wide .sidehud{grid-row:3}
+.arena.phone{
+  --hand-height:clamp(86px,29vw,131px);
+  grid-template-rows:24px 24px 21px minmax(0,1fr) 24px var(--hand-height) 31px;
+  grid-template-areas:"hud" "cpu" "enemy" "mat" "player" "hand" "tools";
+}
+.arena .mat .command:not(.choosecommand){
+  position:absolute;inset:auto auto 6% 50%;transform:translateX(-50%);
+  max-width:88%;pointer-events:none;z-index:18;
+}
+.arena.phone .mat .command:not(.choosecommand){bottom:12%;max-width:92%}
+.arena .mat .command.bigcommand:not(.choosecommand){bottom:auto;top:47%;transform:translate(-50%,-50%)}
+.arena .mat .command button{pointer-events:auto}
+.arena .mat .command.choosecommand{pointer-events:none}
+.arena.dragging .mat .command{visibility:hidden}
+.arena .command .continue-hint{
+  border:0;background:none;color:#e5e8ef;letter-spacing:.12em;font-size:11px;
+  text-decoration:underline;text-underline-offset:4px;padding:5px 12px;min-height:32px;
+}
+.arena .hand .handcard,.arena.hand-locked:not(.dragging) .hand .handcard{
+  width:min(calc((100% - 25px)/6),calc((var(--hand-height) - 7px) * .6857 * .78));
+  transition:width .16s ease,translate .16s ease;
+}
+.arena.hand-openable .hand.touch-open .handcard,.arena.dragging .hand .handcard{
+  width:min(calc((100% - 25px)/6),calc((var(--hand-height) - 7px) * .6857));
+}
+/* Keep the capture target in the layout even when its artwork disappears. */
+.arena .hand .handcard.drag-source .art,
+.arena .hand .handcard.drag-source .detail{visibility:hidden}
+.arena .hand .handcard .detail{touch-action:manipulation}
+.arena .hand{touch-action:manipulation}
+@media(hover:hover) and (pointer:fine){
+  .arena.hand-openable .hand:hover .handcard{
+    width:min(calc((100% - 25px)/6),calc((var(--hand-height) - 7px) * .6857));
+  }
+}
+@media(orientation:portrait){
+  .arena.wide{grid-template-rows:28px 44px 29px minmax(0,1fr) 44px var(--hand-height) 34px;
+    grid-template-areas:"hud" "cpu" "enemy" "mat" "player" "hand" "tools"}
+}
+@media(orientation:landscape) and (max-height:500px){
+  .arena.wide{--hand-height:78px;
+    grid-template-rows:25px 20px minmax(0,1fr) var(--hand-height) 28px;
+    grid-template-areas:"cpu hud player" "cpu enemy player" "cpu mat player" "hand hand hand" "tools tools tools"}
+  .arena.wide .sidehud.cpu,.arena.wide .sidehud.player{grid-row:2/4}
+}
+.builder-heading .my-decks{margin-left:auto;display:flex;align-items:center;gap:5px}
+.builder-heading .my-decks[open]{flex-basis:100%}
+.builder-heading .my-decks summary{width:max-content;font-size:12px}
+.builder-heading .my-decks>div{
+  position:static;display:flex;width:auto;margin-left:4px;background:none;border:0;padding:0
+}
+.builder-heading .my-decks:not([open])>div{display:none}
+.builder .gear-tile.in-deck{border-color:#73ff9d;box-shadow:0 0 0 1px #73ff9d inset,0 0 5px #55ed8470}
+.builder .gear-tile.in-deck .art{outline:1px solid #73ff9d;outline-offset:-1px}
+.builder .gear-tile.in-deck[aria-pressed=true]{outline-color:#d5ffdf}
+.deck-check{
+  left:1px;right:1px;bottom:1px;border-radius:1px;padding:3px 0;
+  font-size:clamp(7px,1.1vw,11px);line-height:1;text-align:center;
+  background:#14271df0;color:#a7ffc4;letter-spacing:.035em
+}
+.deck-backdrop{display:none}
+@media(min-width:1000px) and (min-height:680px) and (pointer:fine){
+  body:has(.builder){max-width:1330px;padding-inline:18px}
+  .builder{height:calc(100dvh - 65px)}
+  .builder .panel{padding:12px}
+  .builder-heading h2{font-size:22px}
+  .builder-heading .my-decks[open]{flex-basis:auto}
+  .builder .deck-stats{font-size:16px}
+  .deck-stats .attribute-icon{font-size:17px}
+  .builder button,.builder select{font-size:14px}
+  .deck-slots{max-width:clamp(500px,68dvh,770px)}
+  .catalog-grid{grid-template-columns:repeat(auto-fit,minmax(clamp(98px,15dvh,178px),1fr))}
+}
+@media(min-width:1536px) and (min-height:690px) and (hover:hover) and (pointer:fine){
+  body:has(.builder){max-width:min(74vw,1300px)}
+  .deck-backdrop{
+    display:block;position:fixed;inset:0;pointer-events:none;overflow:hidden;
+    --backdrop-width:clamp(165px,calc((100vw - min(74vw,1300px))/2 + 16px),410px)
+  }
+  .builder,body:has(.builder)>h1{position:relative}
+  .backdrop-gear{
+    position:absolute;width:var(--backdrop-width);height:43dvh;
+    left:calc(var(--side-index)*(100% - var(--backdrop-width)));
+    top:calc(var(--row-index)*30dvh - 2dvh);z-index:var(--row-index);
+    mask-image:radial-gradient(ellipse 75% 73% at 50% 37%,#000 28%,transparent 73%);
+    animation:backdrop-in .2s ease-out both
+  }
+  .backdrop-gear .art{width:100%;height:100%;aspect-ratio:auto;background:none;border-radius:0}
+  .backdrop-gear .art img{object-fit:cover;object-position:50% 30%;scale:1.25;background:none}
+  .backdrop-gear .missing{display:none}
+  @keyframes backdrop-in{from{opacity:0}to{opacity:.88}}
+}
+@media(prefers-reduced-motion:reduce){
+  .backdrop-gear,.arena .hand .handcard{animation:none;transition:none}
+}
+
+</style></head><body><h1>X-GEAR <small class="muted">ONLINE / v0.5.6 — LOCAL TEST</small></h1><main id="app"></main><aside id="rotate-message" role="status">端末を縦向きに戻すと続けられます。</aside><script>
 const cards=[{"Card_ID": "XG-01 01-15", "Character_ID": "C001", "Name": "Seein' Star", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "I", "Faction": "X", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 1}, {"Card_ID": "XG-01 02-15", "Character_ID": "C002", "Name": "Saki", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "S", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 1}, {"Card_ID": "XG-01 03-15", "Character_ID": "C003", "Name": "Xarx", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "P", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 1}, {"Card_ID": "XG-01 04-15", "Character_ID": "C001", "Name": "Seein' Star", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 1}, {"Card_ID": "XG-01 05-15", "Character_ID": "C002", "Name": "Saki", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "S", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 1}, {"Card_ID": "XG-01 06-15", "Character_ID": "C004", "Name": "Xargah", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "P", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 1}, {"Card_ID": "XG-01 07-15", "Character_ID": "C005", "Name": "Aigis", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "I", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 1}, {"Card_ID": "XG-01 08-15", "Character_ID": "C006", "Name": "Juju", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "S", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 1}, {"Card_ID": "XG-01 09-15", "Character_ID": "C007", "Name": "Pom-Chan", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "P", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 1}, {"Card_ID": "XG-01 10-15", "Character_ID": "C008", "Name": "Dragon Sword Key Holder", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "I", "Faction": "X", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "memelow", "Volume": 1}, {"Card_ID": "XG-01 11-15", "Character_ID": "C009", "Name": "Poppy", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "I", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Poppy Purry Factory", "Volume": 1}, {"Card_ID": "XG-01 12-15", "Character_ID": "C010", "Name": "Nagi", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "S", "Faction": "O", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "ANZU", "Volume": 1}, {"Card_ID": "XG-01 13-15", "Character_ID": "C011", "Name": "Gill", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "S", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "kobeya", "Volume": 1}, {"Card_ID": "XG-01 14-15", "Character_ID": "C012", "Name": "Teriteri", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "metta yatara", "Volume": 1}, {"Card_ID": "XG-01 15-15", "Character_ID": "C013", "Name": "Ekusugi-Kun", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "P", "Faction": "X", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 1}, {"Card_ID": "XG-02 01-18", "Character_ID": "C014", "Name": "Kate", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "I", "Faction": "O", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 2}, {"Card_ID": "XG-02 02-18", "Character_ID": "C015", "Name": "Murakumo", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "S", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 2}, {"Card_ID": "XG-02 03-18", "Character_ID": "C016", "Name": "Winter Ice Cream", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "P", "Faction": "O", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 2}, {"Card_ID": "XG-02 04-18", "Character_ID": "C001", "Name": "Seein' Star", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 2}, {"Card_ID": "XG-02 05-18", "Character_ID": "C002", "Name": "Saki", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "S", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 2}, {"Card_ID": "XG-02 06-18", "Character_ID": "C017", "Name": "Xilo", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "P", "Faction": "X", "Ability": "SB", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 2}, {"Card_ID": "XG-02 07-18", "Character_ID": "C018", "Name": "Gandabull", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "I", "Faction": "X", "Ability": "SB", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "MORIMAZINGER", "Volume": 2}, {"Card_ID": "XG-02 08-18", "Character_ID": "C019", "Name": "Exa", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "S", "Faction": "X", "Ability": "SB", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "toxic ghost", "Volume": 2}, {"Card_ID": "XG-02 09-18", "Character_ID": "C020", "Name": "Denatzera", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "P", "Faction": "O", "Ability": "SB", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "PODO", "Volume": 2}, {"Card_ID": "XG-02 10-18", "Character_ID": "C021", "Name": "WWW Chan", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "aromemi", "Volume": 2}, {"Card_ID": "XG-02 11-18", "Character_ID": "C022", "Name": "Beejyo", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Nao Utsunomiya", "Volume": 2}, {"Card_ID": "XG-02 12-18", "Character_ID": "C018", "Name": "Gandabull", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "I", "Faction": "X", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "MORIMAZINGER", "Volume": 2}, {"Card_ID": "XG-02 15-18", "Character_ID": "C023", "Name": "Dragon Killer", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "S", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Aki Yamamoto", "Volume": 2}, {"Card_ID": "XG-02 13-18", "Character_ID": "C024", "Name": "Nuwa", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "S", "Faction": "O", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "aromemi", "Volume": 2}, {"Card_ID": "XG-02 14-18", "Character_ID": "C025", "Name": "Hatsuri", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "P", "Faction": "X", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "metta yatara", "Volume": 2}, {"Card_ID": "XG-02 16-18", "Character_ID": "C026", "Name": "Sparkle Cat", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Kamereonu", "Volume": 2}, {"Card_ID": "XG-02 17-18", "Character_ID": "C027", "Name": "Moto", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "MOTO", "Volume": 2}, {"Card_ID": "XG-02 18-18", "Character_ID": "C013", "Name": "Ekusugi-Kun", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "I", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 2}, {"Card_ID": "XG-03 01-21", "Character_ID": "C028", "Name": "Xe Methea", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "X", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 2, "Prime_Buff": "Faction X+2", "Buff_X": 2, "Buff_O": 0, "Buff_I": 0, "Buff_S": 0, "Buff_P": 0, "Retry_Count": 0, "Artist": "BRD.PASS", "Volume": 3}, {"Card_ID": "XG-03 02-21", "Character_ID": "C029", "Name": "Eskhatos", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "O", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 2, "Prime_Buff": "Faction O+2", "Buff_X": 0, "Buff_O": 2, "Buff_I": 0, "Buff_S": 0, "Buff_P": 0, "Retry_Count": 0, "Artist": "Magane Yamauchi", "Volume": 3}, {"Card_ID": "XG-03 03-21", "Character_ID": "C030", "Name": "Atocelam", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "X", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 1, "Prime_Buff": "Attribute I+3/S+2/P+1", "Buff_X": 0, "Buff_O": 0, "Buff_I": 3, "Buff_S": 2, "Buff_P": 1, "Retry_Count": 0, "Artist": "Magane Yamauchi", "Volume": 3}, {"Card_ID": "XG-03 04-21", "Character_ID": "C031", "Name": "Kenma", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "X", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 1, "Prime_Buff": "Attribute S+3/P+2/I+1", "Buff_X": 0, "Buff_O": 0, "Buff_I": 1, "Buff_S": 3, "Buff_P": 2, "Retry_Count": 0, "Artist": "BRD.PASS", "Volume": 3}, {"Card_ID": "XG-03 05-21", "Character_ID": "C032", "Name": "Laelaps", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "X", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 1, "Prime_Buff": "Attribute P+3/I+2/S+1", "Buff_X": 0, "Buff_O": 0, "Buff_I": 2, "Buff_S": 1, "Buff_P": 3, "Retry_Count": 0, "Artist": "vlm", "Volume": 3}, {"Card_ID": "XG-03 06-21", "Character_ID": "C033", "Name": "The Create Book & Fountain Pen", "Card_Type": "PRIME", "Power": null, "Cost": null, "Attribute": null, "Faction": "X", "Ability": null, "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": 3, "Prime_Buff": "RETRYx1", "Buff_X": 0, "Buff_O": 0, "Buff_I": 0, "Buff_S": 0, "Buff_P": 0, "Retry_Count": 1, "Artist": "unaiukino", "Volume": 3}, {"Card_ID": "XG-03 07-21", "Character_ID": "C034", "Name": "Meteorite", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "I", "Faction": "O", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "clayencee", "Volume": 3}, {"Card_ID": "XG-03 08-21", "Character_ID": "C035", "Name": "Pokkuramu", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "S", "Faction": "O", "Ability": "SB", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "NOY", "Volume": 3}, {"Card_ID": "XG-03 09-21", "Character_ID": "C036", "Name": "Kazuha", "Card_Type": "GEAR", "Power": 2, "Cost": 2, "Attribute": "S", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "HANBEE", "Volume": 3}, {"Card_ID": "XG-03 10-21", "Character_ID": "C037", "Name": "On", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "metta yatara", "Volume": 3}, {"Card_ID": "XG-03 11-21", "Character_ID": "C038", "Name": "Giger", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "I", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": 3}, {"Card_ID": "XG-03 12-21", "Character_ID": "C039", "Name": "Donut Shop", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "S", "Faction": "X", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": 3}, {"Card_ID": "XG-03 13-21", "Character_ID": "C040", "Name": "Zakuri", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "S", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "LOVEKID", "Volume": 3}, {"Card_ID": "XG-03 14-21", "Character_ID": "C041", "Name": "Sister Clara", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "karoooome knowledge", "Volume": 3}, {"Card_ID": "XG-03 15-21", "Character_ID": "C042", "Name": "Cho", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "DEPPA", "Volume": 3}, {"Card_ID": "XG-03 16-21", "Character_ID": "C043", "Name": "Tosca", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "S", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "SG", "Volume": 3}, {"Card_ID": "XG-03 17-21", "Character_ID": "C044", "Name": "Dibare", "Card_Type": "GEAR", "Power": 4, "Cost": 4, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "SUBBARU。", "Volume": 3}, {"Card_ID": "XG-03 18-21", "Character_ID": "C045", "Name": "Love & Foul", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Kou", "Volume": 3}, {"Card_ID": "XG-03 19-21", "Character_ID": "C046", "Name": "Ritu", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "P", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "knD", "Volume": 3}, {"Card_ID": "XG-03 20-21", "Character_ID": "C047", "Name": "Marrow", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "P", "Faction": "O", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Xoma18", "Volume": 3}, {"Card_ID": "XG-03 21-21", "Character_ID": "C002", "Name": "Saki", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "P", "Faction": "X", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": 3}, {"Card_ID": "XG-X 01-03", "Character_ID": "C048", "Name": "Exis", "Card_Type": "GEAR", "Power": 5, "Cost": 5, "Attribute": "I", "Faction": "X", "Ability": "NONE", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS", "Volume": "X"}, {"Card_ID": "XG-X 02-03", "Character_ID": "C049", "Name": "Vlm-Chan", "Card_Type": "GEAR", "Power": 1, "Cost": 1, "Attribute": "S", "Faction": "X", "Ability": "GK", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "vlm", "Volume": "X"}, {"Card_ID": "XG-X 03-03", "Character_ID": "C050", "Name": "Niro", "Card_Type": "GEAR", "Power": 3, "Cost": 3, "Attribute": "P", "Faction": "X", "Ability": "S", "DS_1": null, "DS_2": null, "DS_3": null, "DS_4": null, "DS_5": null, "DS_6": null, "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "Magane Yamauchi", "Volume": "X"}, {"Card_ID": "XG-PR 01", "Character_ID": "C051", "Name": "X-Gears", "Card_Type": "DS", "Power": null, "Cost": 4, "Attribute": null, "Faction": "X", "Ability": "DS", "DS_1": "S", "DS_2": "P", "DS_3": "I", "DS_4": "I", "DS_5": "P", "DS_6": "S", "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS, vlm, Maganeyamauchi", "Volume": "PR"}, {"Card_ID": "XG-PR 02", "Character_ID": "C052", "Name": "Battenshi", "Card_Type": "DS", "Power": null, "Cost": 4, "Attribute": null, "Faction": "O", "Ability": "DS", "DS_1": "P", "DS_2": "I", "DS_3": "S", "DS_4": "S", "DS_5": "I", "DS_6": "P", "PS": null, "Prime_Buff": null, "Buff_X": null, "Buff_O": null, "Buff_I": null, "Buff_S": null, "Buff_P": null, "Retry_Count": null, "Artist": "BRD.PASS, vlm, Maganeyamauchi", "Volume": "PR"}];
 const gears=cards.filter(c=>c.Card_Type!=='PRIME'), primes=cards.filter(c=>c.Card_Type==='PRIME'), attrs=['I','S','P'], names={I:'Impact',S:'Slash',P:'Pierce'}, app=document.getElementById('app');
 let deck=[],prime='',state=null,phase='build',pick=null,enemy=null,pending=null,log=[],filter='ALL', faction='ALL', ability='ALL', sort='id';
@@ -370,29 +475,36 @@ function gearTile(c,catalog=false){
   const added=deck.some(x=>x.Card_ID===c.Card_ID);
   const slots=catalog?allowedSlots(c):[];
   return `<div class="gear-cell">
-    <button type="button" class="gear-tile ${catalog&&!added&&!slots.length?'blocked':''}"
+    <button type="button" class="gear-tile ${catalog&&added?'in-deck':catalog&&!slots.length?'blocked':''}"
       aria-label="${esc(c.Name)}${catalog&&added?'、追加済み':''}" aria-pressed="${active}"
       data-gear="${c.Card_ID}" data-area="${area}" onpointerdown="holdGear(event)" onclick="selectGear(this)">
-      ${art(c,false,catalog)}${catalog&&added?'<b class="deck-check" aria-hidden="true">✓</b>':''}</button>
+      ${art(c,false,catalog)}${catalog&&added?'<b class="deck-check" aria-hidden="true">✓ IN DECK</b>':''}</button>
     ${active&&!catalog?`<button class="tile-action" aria-label="除外" onclick="removeGear('${c.Card_ID}')">−</button>`:''}
     ${active&&slots.length?`<div class="tile-add">
       ${c.Card_Type==='DS'?`<select id="ds-slot" aria-label="DS 属性">${options(Object.fromEntries(slots.map(a=>[a,a])),slots[0])}</select>`:''}
       <button class="tile-action" aria-label="追加" onclick="addGear('${c.Card_ID}')">＋</button></div>`:''}
   </div>`;
 }
+function deckBackdrop(){
+  return '<div class="deck-backdrop" aria-hidden="true">'+deck.slice().reverse().map((c,i)=>
+    `<div class="backdrop-gear" style="--side-index:${i%2};--row-index:${Math.floor(i/2)}">${art(c,false,true)}</div>`
+  ).join('')+'</div>';
+}
 function build(){
+  const menu=app.querySelector('.my-decks');
+  if(menu)deckMenuOpen=menu.open;
   const scroll=app.querySelector('.catalog-scroll')?.scrollTop||0;
   const selectedPrime=primes.find(c=>c.Card_ID===prime);
   const shown=sortedGears().filter(c=>(filter==='ALL'||filter===c.Attribute||filter===c.Card_Type)
     &&(faction==='ALL'||faction===c.Faction)&&(ability==='ALL'||ability===(c.Card_Type==='DS'?'DS':c.Ability)));
-  app.innerHTML=`<div class="builder">
+  app.innerHTML=`${deckBackdrop()}<div class="builder">
     <section class="panel deck-workbench">
       <div class="builder-heading"><h2>デッキ構築</h2>
         <select aria-label="保存済みデッキ" onchange="openDeck(this.value)">${options(
           {'':'MY DECKS',...Object.fromEntries(savedDecks.map(d=>[d.id,d.name]))},editingDeck)}</select>
         <button onclick="nameDeck(false)">保存</button>
-        <details class="my-decks" ${deckMenuOpen?'open':''} ontoggle="deckMenuOpen=this.open">
-          <summary aria-label="デッキメニュー">⋯</summary><div class="build-actions">
+        <details class="my-decks" ${deckMenuOpen?'open':''} ontoggle="if(this.isConnected)deckMenuOpen=this.open">
+          <summary aria-label="デッキメニュー">デッキ操作</summary><div class="build-actions">
           <button onclick="newDeck()">新規</button><button onclick="deck=randomDeck();focusedCard='';render()">ランダム</button>
           <button onclick="deck=[];focusedCard='';render()">クリア</button>
           <button ${editingDeck?'':'disabled'} onclick="nameDeck(true)">複製</button>
@@ -443,21 +555,18 @@ function cpuRetry(){if(!state.retry[1])return false;let {a,b,w}=pending;let use=
 function start(rematch=false){let p=primes.find(c=>c.Card_ID===prime),q=p?(opponent==='random'?shuffle(primes)[0]:byId(presets[opponent][0])):null;if(rematch&&state)q=state.primes[1];let cpu=rematch&&state?state.originalCPU.slice():cpuDeck(q);cpuLogOpen=false;state={playerCost:cost(deck),seen:[],thoughts:[],originalCPU:cpu.slice(),hands:[deck.slice(),cpu],primes:[p,q],ps:[p?.PS||0,q?.PS||0],retry:[p?.Retry_Count||0,q?.Retry_Count||0],wins:[0,0],round:0,history:[],results:[]};log=[];warmBattleImages();phase="intro";render();let match=state;fx("start");setTimeout(()=>{if(state!==match||phase!=="intro")return;phase="primeintro";render();fx("flip");setTimeout(()=>{if(state===match&&phase==="primeintro")next()},p?650:100)},800)}
 function next(){pick=null;pending=null;psDraft=0;enemy=cpuChoose();phase='choose';render(true)}
 function cancelPick(){if(phase!=='set')return;pick=null;phase='choose';render()}
-function handClick(e,i){
-  const hand=e.currentTarget.closest('.hand');
-  if(e.detail && e.pointerType!=='mouse' && matchMedia('(any-pointer:coarse)').matches &&
-      phase==='choose' && !hand.classList.contains('touch-open')){
-    hand.classList.add('touch-open');
-    return;
-  }
-  choose(i);
-}
 function choose(i){if(!['choose','set'].includes(phase))return;let c=state.hands[0][i];if(!c)return;if(pick?.c===c){cancelPick();return}else{pick={c,shield:false,ps:0};phase='set';sound(520)}render()}
-function setGear(shield){if(phase!=='set')return;if(shield&&pick.c.Ability!=='S')return;let origins=[document.querySelector('.handcard.selected .art')?.getBoundingClientRect(),document.querySelector('.enemyhand .art')?.getBoundingClientRect()];psDraft=0;pick.shield=shield;enemy.ps=cpuPS();enemy.intent=enemy.ps>0;phase=!shield&&state.ps[0]>0?'ps':'ready';render();fx('set');flyIn(origins)}
+function setGear(shield,sourceRect){if(phase!=='set')return;if(shield&&pick.c.Ability!=='S')return;let origins=[sourceRect??document.querySelector('.handcard.selected .art')?.getBoundingClientRect(),document.querySelector('.enemyhand .art')?.getBoundingClientRect()];psDraft=0;pick.shield=shield;enemy.ps=cpuPS();enemy.intent=enemy.ps>0;phase=!shield&&state.ps[0]>0?'ps':'ready';render();fx('set');flyIn(origins)}
 function ps(n){pick.ps=n;sound(700);if(!n&&enemy.intent&&state.ps[0]>0&&!pick.shield){psDraft=0;phase='psresponse';render()}else{if(n&&!enemy.intent)enemy.ps=cpuPS(n);ready()}}
 function resolve(x,p){let c=x.c,roll=c.Card_Type==='DS'?1+Math.floor(Math.random()*6):null,base=roll??c.Power,a=roll?c['DS_'+roll]:c.Attribute,buff=(p?.['Buff_'+a]||0)+(p?.['Buff_'+c.Faction]||0);return {...x,roll,base,a,buff,total:base+buff+x.ps}}
 function judge(a,b){if(a.shield||b.shield){if(a.shield&&b.c.Ability==='SB')return 1;if(b.shield&&a.c.Ability==='SB')return 0;return -1}let g=a.c.Ability==='GK'&&b.base===5,h=b.c.Ability==='GK'&&a.base===5;if(g||h)return g?0:1;if(a.total!==b.total)return a.total>b.total?0:1;if(a.a===b.a)return -1;return {I:'S',S:'P',P:'I'}[a.a]===b.a?0:1}
-async function reveal(){if(phase!=='ready')return;state.ps[0]-=pick.ps;state.ps[1]-=enemy.ps;let a=resolve(pick,state.primes[0]),b=resolve(enemy,state.primes[1]);pending={a,b,w:judge(a,b)};if(!state.seen.some(c=>c.Card_ID===a.c.Card_ID))state.seen.push(a.c);enemy.retryIntent=cpuRetry();phase='rolling';render();animateBattle('reveal');fx('flip');let match=state, battle=pending, alive=()=>state===match&&pending===battle&&phase==='rolling', vs=[a,b], els=[...document.querySelectorAll('.battlepiece')], badges=els.map(e=>e.querySelector('.powerbadge')), values=vs.map(v=>v.base);if(vs.some(v=>v.roll)){for(let k=0;k<8;k++){await wait(95);if(!alive())return;els.forEach((e,j)=>{if(vs[j].roll)e.querySelector('.dicebadge').textContent='⚄ '+(1+Math.floor(Math.random()*6))});sound(300+Math.random()*400,.045)}els.forEach((e,j)=>{if(vs[j].roll)e.querySelector('.dicebadge').textContent='⚄ '+vs[j].roll+' / '+names[vs[j].a];if(vs[j].roll){badges[j].outerHTML=powerArt(vs[j],false);badges[j]=e.querySelector('.powerbadge');badges[j].querySelector('.powervalue').textContent=values[j]}})}await wait(260);if(!alive())return;for(let key of ['buff','ps']){for(let k=0;k<Math.max(...vs.map(v=>v.shield?0:v[key]));k++){if(!alive())return;vs.forEach((v,j)=>{if(!v.shield&&v[key]>k){badges[j].querySelector('.powervalue').textContent=++values[j];badges[j].animate([{scale:1.5,color:key==='buff'?'#ffce73':'#7deaff'},{scale:1}],{duration:190});}});fx(key);await wait(190)}}if(!alive())return;let [kind,actor]=abilityKind(a,b);if(actor>=0){flashAbility(els[actor],kind);fx(kind);await wait(kind==='shield'?450:850);if(!alive())return}let r=els.map(e=>e.getBoundingClientRect()),dx=(r[1].left+r[1].width/2-r[0].left-r[0].width/2),dy=(r[1].top+r[1].height/2-r[0].top-r[0].height/2);els.forEach((e,j)=>{let d=j?-1:1;e.animate([{translate:'0px 0px'},{translate:`${-dx*.13*d}px ${-dy*.13*d}px`,offset:.36},{translate:`${dx*.34*d}px ${dy*.34*d}px`,offset:.65},{translate:`${dx*.34*d}px ${dy*.34*d}px`,offset:.85},{translate:'0px 0px'}],{duration:480,easing:'linear'})});await wait(310);if(!alive())return;fx(kind==='shield'?'shield':kind==='sb'?'break':'clash');if(kind==='sb'){let target=badges[1-actor];target.animate([{scale:1,opacity:1},{scale:1.7,opacity:0}],{duration:180,fill:'forwards'})}document.querySelector('.mat')?.animate([{translate:'0px'},{translate:'5px -3px'},{translate:'-4px 2px'},{translate:'0px'}],{duration:140});await wait(190);if(!alive())return;phase=state.retry.some(Boolean)?'retry':'result';render();sound(pending.w===0?880:pending.w===1?110:330,.22)}
+async function reveal(){if(phase!=='ready')return;state.ps[0]-=pick.ps;state.ps[1]-=enemy.ps;let a=resolve(pick,state.primes[0]),b=resolve(enemy,state.primes[1]);pending={a,b,w:judge(a,b)};if(!state.seen.some(c=>c.Card_ID===a.c.Card_ID))state.seen.push(a.c);enemy.retryIntent=cpuRetry();phase='rolling';render();animateBattle('reveal');fx('flip');let match=state, battle=pending, alive=()=>state===match&&pending===battle&&phase==='rolling', vs=[a,b], els=[...document.querySelectorAll('.battlepiece')], badges=els.map(e=>e.querySelector('.powerbadge')), values=vs.map(v=>v.base);if(vs.some(v=>v.roll)){for(let k=0;k<8;k++){await wait(95);if(!alive())return;els.forEach((e,j)=>{if(vs[j].roll)e.querySelector('.dicebadge').textContent='⚄ '+(1+Math.floor(Math.random()*6))});sound(300+Math.random()*400,.045)}els.forEach((e,j)=>{if(vs[j].roll)e.querySelector('.dicebadge').textContent='⚄ '+vs[j].roll+' / '+names[vs[j].a];if(vs[j].roll){badges[j].outerHTML=powerArt(vs[j],false);badges[j]=e.querySelector('.powerbadge');badges[j].querySelector('.powervalue').textContent=values[j]}})}await wait(260);if(!alive())return;for(let key of ['buff','ps']){for(let k=0;k<Math.max(...vs.map(v=>v.shield?0:v[key]));k++){if(!alive())return;vs.forEach((v,j)=>{if(!v.shield&&v[key]>k){badges[j].querySelector('.powervalue').textContent=++values[j];badges[j].animate([{scale:1.5,color:key==='buff'?'#ffce73':'#7deaff'},{scale:1}],{duration:190});}});fx(key);await wait(190)}}if(!alive())return;let [kind,actor]=abilityKind(a,b);if(actor>=0){flashAbility(els[actor],kind);fx(kind);await wait(kind==='shield'?450:850);if(!alive())return}let r=els.map(e=>e.getBoundingClientRect()),dx=(r[1].left+r[1].width/2-r[0].left-r[0].width/2),dy=(r[1].top+r[1].height/2-r[0].top-r[0].height/2);els.forEach((e,j)=>{let d=j?-1:1;e.animate([{translate:'0px 0px'},{translate:`${-dx*.13*d}px ${-dy*.13*d}px`,offset:.36},{translate:`${dx*.34*d}px ${dy*.34*d}px`,offset:.65},{translate:`${dx*.34*d}px ${dy*.34*d}px`,offset:.85},{translate:'0px 0px'}],{duration:480,easing:'linear'})});await wait(310);if(!alive())return;fx(kind==='shield'?'shield':kind==='sb'?'break':'clash');if(kind==='sb'){let target=badges[1-actor];target.animate([{scale:1,opacity:1},{scale:1.7,opacity:0}],{duration:180,fill:'forwards'})}document.querySelector('.mat')?.animate([{translate:'0px'},{translate:'5px -3px'},{translate:'-4px 2px'},{translate:'0px'}],{duration:140});await wait(190);if(!alive())return;sound(pending.w===0?880:pending.w===1?110:330,.22);settleReveal()}
+function settleReveal(){
+  if(state.retry[0]){phase='retry';render();return}
+  if(state.retry[1]&&enemy.retryIntent){state.retry[1]=0;rewind();return}
+  phase='result';
+  render();
+}
 function retry(use){let e=enemy.retryIntent;if(use&&e){state.retry=[0,0];rewind()}else if(use){state.retry[0]=0;if(state.retry[1]&&pending.w===1&&(state.wins[1]===2||state.round>=3)){state.retry[1]=0;phase='result';log.push('CPU COUNTER RETRY');render()}else rewind()}else if(e){state.retry[1]=0;if(state.retry[0]){phase='counter';render()}else rewind()}else{phase='result';render()}}
 function counter(use){if(use){state.retry[0]=0;log.push('YOU COUNTER RETRY');phase='result';render()}else rewind()}
 function rewind(){let origins=[...document.querySelectorAll('.battlepiece')].map(e=>e.getBoundingClientRect());let id=pick.c.Card_ID;state.ps[0]+=pick.ps;state.ps[1]+=enemy.ps;log.push(`RETRY: ${pending.a.c.Name} vs ${pending.b.c.Name} — 無効`);next();let i=state.hands[0].findIndex(c=>c.Card_ID===id);let el=document.querySelector(`.handcard[data-index="${i}"]`);if(el&&origins[0])flyElement(el,origins[0]);let cpu=document.querySelector('.enemyhand .art');if(cpu&&origins[1])flyElement(cpu,origins[1]);sound(390,.2)}
@@ -487,7 +596,7 @@ function usedPositions(){return phone?mobileUsed:positions}
 function matchups(){return phone?`<div class="matchups" aria-label="属性相性">
   ${['I','S','P','I'].map(attributeIcon).join(' ＞ ')}</div>`:''}
 function reloadGame(){
-  resetTouch();
+  resetBattleInput();
   if(phase==='build')saveWorkbench();
   else checkpoint();
   location.reload();
@@ -526,9 +635,6 @@ const positions=[[[11.2,56.3],[26,56.3],[11.2,81.3],[26,81.3],[40.8,81.3]],[[89,
 function placed(c,x,y,angle=0,back=false,extra=''){return `<div class="placed ${extra}" style="left:${x}%;top:${y}%;--rot:${angle}deg" ${back?'':`onclick="inspectById('${c.Card_ID}')"`}>${art(c,back)}</div>`}
 function inspectById(id){let c=[...gears,...primes].find(c=>c.Card_ID===id);if(c)inspect(c)}
 function activeSet(){return ['ps','psresponse','ready','rolling','retry','counter','result','moving'].includes(phase)}
-function dragStart(e,i){if(!['choose','set'].includes(phase)||!state.hands[0][i]){e.preventDefault();return}e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move';let arena=document.querySelector('.arena');arena?.classList.add('dragging');fx("grab");dragIndex=i;dragGhost=document.createElement("div");dragGhost.className="dragghost";dragGhost.innerHTML=art(state.hands[0][i]);document.body.append(dragGhost);let blank=document.createElement("canvas");blank.width=blank.height=1;e.dataTransfer.setDragImage(blank,0,0);arena?.classList.toggle('shieldable',state.hands[0][i].Ability==='S')}
-function dragEnd(){document.querySelector('.arena')?.classList.remove('dragging','shieldable');document.querySelectorAll('.dropzone').forEach(e=>e.classList.remove('hot'));dragGhost?.remove();dragGhost=null;dragMode=null;dragIndex=null}
-function dropGear(e,shield){e.preventDefault();let raw=e.dataTransfer.getData('text/plain');dragEnd();if(!/^\d+$/.test(raw)||!['choose','set'].includes(phase))return;let c=state.hands[0][Number(raw)];if(!c||(shield&&c.Ability!=='S'))return;pick={c,shield:false,ps:0};phase='set';render();setGear(shield)}
 function flyElement(el,origin){if(!el||!origin||!el.animate)return;let r=el.getBoundingClientRect();if(!r.width||!r.height)return;let dx=origin.left+origin.width/2-r.left-r.width/2,dy=origin.top+origin.height/2-r.top-r.height/2;el.animate([{translate:`${dx}px ${dy}px`,scale:`${origin.width/r.width} ${origin.height/r.height}`},{translate:'0px 0px',scale:'1'}],{duration:280,easing:'ease-out'})}
 function flyIn(origins){document.querySelectorAll('.battlepiece').forEach((el,i)=>flyElement(el,origins[i]))}
 
@@ -537,12 +643,12 @@ function powerArt(v,rolling){let name={I:'impact',S:'slash',P:'pierce'}[v.a],src
 function abilityKind(a,b){if(a.shield||b.shield)return a.shield&&b.c.Ability==='SB'?['sb',1]:b.shield&&a.c.Ability==='SB'?['sb',0]:['shield',-1];if(a.c.Ability==='GK'&&b.base===5)return ['gk',0];if(b.c.Ability==='GK'&&a.base===5)return ['gk',1];return ['',-1]}
 function flashAbility(el,k){let f=document.createElement('span');f.className='abilityflash';f.innerHTML=`<span>${k.toUpperCase()}</span><img src="assets/common/icon_${k}.png" onload="this.parentNode.classList.add('hasicon')" onerror="this.remove()">`;el.append(f);f.animate([{scale:.3,opacity:0},{scale:1.2,opacity:1},{scale:1,opacity:1}],{duration:240,fill:'forwards'});return f}
 
-function render(announce=false){const previousCommand=app.querySelector(".command:not(.choosecommand,.leaving-command)");const commandRect=previousCommand?.getBoundingClientRect();resetTouch();resetBuilderHold();if(phase==='build'){saveWorkbench();build();return}if(phase==='resume'){renderResume();return}checkpoint();let s=state,shown=['rolling','retry','counter','result','end','moving'].includes(phase)&&pending,locked=['ps','psresponse','ready'].includes(phase),board='';s.results.slice(0,5).forEach((r,i)=>{[r.a,r.b].forEach((v,j)=>{let [x,y]=usedPositions()[j][i];board+=placed(v.c,x,y,(j?180:0)+(r.w===j?0:90),false,'used-card')})});
+function render(announce=false){const previousCommand=app.querySelector(".command:not(.choosecommand,.leaving-command)");const commandRect=previousCommand?.getBoundingClientRect();resetBattleInput();trackPhase();resetBuilderHold();if(phase==='build'){saveWorkbench();build();return}if(phase==='resume'){renderResume();return}checkpoint();let s=state,shown=['rolling','retry','counter','result','end','moving'].includes(phase)&&pending,locked=['ps','psresponse','ready'].includes(phase),board='';s.results.slice(0,5).forEach((r,i)=>{[r.a,r.b].forEach((v,j)=>{let [x,y]=usedPositions()[j][i];board+=placed(v.c,x,y,(j?180:0)+(r.w===j?0:90),false,'used-card')})});
 for(let j=0;j<2;j++){let p=s.primes[j];if(p)board+=placed(p,...boardCoords.prime[j], j?180:0,phase==='intro','prime-card '+(phase==='primeintro'?'primeflip':''));let tokens=Array.from({length:p?.PS||0},(_,i)=>`<img class="${i<s.ps[j]?'':'spent'}" src="assets/common/ps_token.png" alt="PS">`).join('');if(p?.Retry_Count)tokens+=`<img class="${s.retry[j]?'':'spent'}" src="assets/common/retry_token.png" alt="RETRY">`;board+=`<div class="tokens token-${j}" style="left:${boardCoords.tokens[j][0]}%;top:${boardCoords.tokens[j][1]}%">${tokens}</div>`}
 if(shown&&(phase!=='end'||s.round===6)){board+=placed(pending.a.c,...boardCoords.battle[0],pending.a.shield?90:0,false,'battlepiece '+outcome(0));board+=placed(pending.b.c,...boardCoords.battle[1],pending.b.shield?270:180,false,'battlepiece '+outcome(1));board=decorate(board)}else if(locked){board+=placed(pick.c,...boardCoords.battle[0],0,true,'battlepiece');board+=placed(enemy.c,...boardCoords.battle[1],180,true,'battlepiece')}
-let controls='',status=phase==='intro'?'GEAR UP!':phase==='primeintro'?'PRIME REVEAL':'';if(phase==='choose'&&announce)status='SELECT YOUR GEAR';if(phase==='set'){status=pick.c.Name;controls=`<button onclick="cancelPick()">CANCEL</button><button onclick="setGear(false)">SET</button>${pick.c.Ability==='S'?'<button onclick="setGear(true)">SHIELD SET</button>':''}`}if(locked){status=phase==='psresponse'?`CPU PS +${enemy.ps} / RESPONSE`:'✕ PRIME STRIKE ✕';controls=psButtons(phase==='psresponse'?'respond':'ps');if(phase==='ready'){status='READY';controls='<button onclick="reveal()">REVEAL / 公開</button>'}}
-if(shown&& !['end','rolling','moving'].includes(phase)){status=`${pending.w===0?'YOU WIN':pending.w===1?'CPU WIN':'DRAW'}　 /　 ${pending.a.shield?'SHIELD':pending.a.total} : ${pending.b.shield?'SHIELD':pending.b.total}`;controls=`<small>YOU: ${pending.a.shield?'SHIELD':`${pending.a.base} + ${pending.a.buff} + ${pending.a.ps}`}　 CPU: ${pending.b.shield?'SHIELD':`${pending.b.base} + ${pending.b.buff} + ${pending.b.ps}`}</small>`;if(phase==='retry')controls+=`<button ${!s.retry[0]?'disabled':''} onclick="retry(true)">RETRY</button><button onclick="retry(false)">PASS</button>`;if(phase==='counter')controls+='<button onclick="counter(true)">COUNTER RETRY</button><button onclick="counter(false)">許可</button>';if(phase==='result')controls+='<button onclick="commit()">NEXT / 結果確定</button>'}if(phase==='rolling')status='REVEAL / POWER UP';if(phase==='moving')status='RESULT';if(phase==='end'){status=s.wins[0]===s.wins[1]?'DRAW':s.wins[0]>s.wins[1]?'VICTORY':'DEFEAT';controls='<button onclick="start(true)">REMATCH / 再戦</button><button onclick="start()">NEXT BATTLE / 次の戦い</button>'}
-app.innerHTML=`<div class="arena ${phone?'phone':'wide'} ${phase==='choose'?'hand-openable':'hand-locked'}"><div class="hud"><span>ROUND ${Math.min(s.round+1,6)} / 6</span><b>YOU ${s.wins[0]} : ${s.wins[1]} CPU</b></div>${sideHUD(s,1)}${sideHUD(s,0)}<div class="enemyhand">${s.hands[1].filter(c=>!activeSet()||c!==enemy.c).map(c=>art(c,true)).join('')}</div><div class="board-slot"><div class="mat">${board}<div class="dropzone" ondragover="dragOver(event,false)" ondragleave="dragLeave(event)" ondrop="dropGear(event,false)">NORMAL</div><div class="dropzone shielddrop" ondragover="dragOver(event,true)" ondragleave="dragLeave(event)" ondrop="dropGear(event,true)">SHIELD</div></div></div><div class="command ${status?'':'empty-command'} ${phase==='choose'&&announce?'choosecommand':''} ${['intro','primeintro','end'].includes(phase)?'bigcommand':''}">${phase==='choose'?`<small>ROUND ${String(s.round+1).padStart(2,'0')}</small>`:''}<strong>${esc(status)}</strong><div>${controls}</div></div><div class="hand">${s.hands[0].map((c,i)=>activeSet()&&c===pick?.c?'':`<div data-index="${i}" class="handcard ${pick?.c.Card_ID===c.Card_ID?'selected':''}"><button ${!['choose','set'].includes(phase)?'disabled':''} draggable="true" ondragstart="dragStart(event,${i})" ondragend="dragEnd()" onpointerdown="startTouch(event,${i})" onclick="handClick(event,${i})">${art(c)}</button><button class="detail" onclick="inspectById('${c.Card_ID}')">拡大</button></div>`).join('')}</div><nav class="battle-tools" aria-label="対戦メニュー"><details><summary>BATTLE LOG</summary>${log.map(x=>`<p>${esc(x)}</p>`).join('')}</details><details class="settings"><summary aria-label="設定">⚙</summary><div class="settings-content"><details class="cpulog" ${cpuLogOpen?'open':''} ontoggle="cpuLogOpen=this.open"><summary>CPU LOG</summary>${s.thoughts.filter(x=>phase==='end'||!x.startsWith(`TURN ${s.round+1}:`)||['retry','counter','result','moving'].includes(phase)).map(x=>`<p>${esc(x)}</p>`).join('')}${phase==='end'?'<hr>CPU DECK<br>'+s.originalCPU.map(c=>esc(c.Name)+' / '+esc(c.Card_ID)+' / '+names[c.slot]).join('<br>'):''}</details><button onclick="returnToBuilder()">デッキ構築へ</button><button onclick="reloadGame()">リロード</button>${matchups()}<button onclick="toggleBGM(this)">${bgmOn?'BGM ON':'BGM OFF'}</button><button onclick="toggleSE(this)">${muted?'SE OFF':'SE ON'}</button></div></details></nav></div>`;fadeCommand(previousCommand,commandRect)}
+let controls='',status=phase==='intro'?'GEAR UP!':phase==='primeintro'?'PRIME REVEAL':'';if(phase==='choose'&&announce)status='SELECT YOUR GEAR';if(phase==='set'){status=pick.c.Name;controls=`<button onclick="cancelPick()">CANCEL</button><button onclick="setGear(false)">SET</button>${pick.c.Ability==='S'?'<button onclick="setGear(true)">SHIELD SET</button>':''}`}if(locked){status=phase==='psresponse'?`CPU PS +${enemy.ps} / RESPONSE`:'✕ PRIME STRIKE ✕';controls=psButtons(phase==='psresponse'?'respond':'ps');if(phase==='ready'){status='READY';controls='<button class="continue-hint" onclick="advanceBattle()">TAP TO REVEAL</button>'}}
+if(shown&& !['end','rolling','moving'].includes(phase)){status=`${pending.w===0?'YOU WIN':pending.w===1?'CPU WIN':'DRAW'}　 /　 ${pending.a.shield?'SHIELD':pending.a.total} : ${pending.b.shield?'SHIELD':pending.b.total}`;controls=`<small>YOU: ${pending.a.shield?'SHIELD':`${pending.a.base} + ${pending.a.buff} + ${pending.a.ps}`}　 CPU: ${pending.b.shield?'SHIELD':`${pending.b.base} + ${pending.b.buff} + ${pending.b.ps}`}</small>`;if(phase==='retry')controls+=`<button ${!s.retry[0]?'disabled':''} onclick="retry(true)">RETRY</button><button onclick="retry(false)">PASS</button>`;if(phase==='counter')controls+='<button onclick="counter(true)">COUNTER RETRY</button><button onclick="counter(false)">許可</button>';if(phase==='result')controls+='<button class="continue-hint" onclick="advanceBattle()">TAP TO CONTINUE</button>'}if(phase==='rolling')status='REVEAL / POWER UP';if(phase==='moving')status='RESULT';if(phase==='end'){status=s.wins[0]===s.wins[1]?'DRAW':s.wins[0]>s.wins[1]?'VICTORY':'DEFEAT';controls='<button onclick="start(true)">REMATCH / 再戦</button><button onclick="start()">NEXT BATTLE / 次の戦い</button>'}
+app.innerHTML=`<div class="arena phase-${phase} ${phone?'phone':'wide'} ${phase==='choose'?'hand-openable':'hand-locked'}"><div class="hud"><span>ROUND ${Math.min(s.round+1,6)} / 6</span><b>YOU ${s.wins[0]} : ${s.wins[1]} CPU</b></div>${sideHUD(s,1)}${sideHUD(s,0)}<div class="enemyhand">${s.hands[1].filter(c=>!activeSet()||c!==enemy.c).map(c=>art(c,true)).join('')}</div><div class="board-slot"><div class="mat">${board}<div class="dropzone">NORMAL</div><div class="dropzone shielddrop">SHIELD</div><div class="command ${status?'':'empty-command'} ${phase==='choose'&&announce?'choosecommand':''} ${['intro','primeintro','end'].includes(phase)?'bigcommand':''}">${phase==='choose'?`<small>ROUND ${String(s.round+1).padStart(2,'0')}</small>`:''}<strong>${esc(status)}</strong><div>${controls}</div></div></div></div><div class="hand">${s.hands[0].map((c,i)=>activeSet()&&c===pick?.c?'':`<div data-index="${i}" class="handcard ${pick?.c.Card_ID===c.Card_ID?'selected':''}"><button ${!['choose','set'].includes(phase)?'disabled':''} draggable="false" data-drag-card onclick="choose(${i})">${art(c)}</button><button class="detail" onclick="inspectById('${c.Card_ID}')">拡大</button></div>`).join('')}</div><nav class="battle-tools" aria-label="対戦メニュー"><details><summary>BATTLE LOG</summary>${log.map(x=>`<p>${esc(x)}</p>`).join('')}</details><details class="settings"><summary aria-label="設定">⚙</summary><div class="settings-content"><details class="cpulog" ${cpuLogOpen?'open':''} ontoggle="cpuLogOpen=this.open"><summary>CPU LOG</summary>${s.thoughts.filter(x=>phase==='end'||!x.startsWith(`TURN ${s.round+1}:`)||['retry','counter','result','moving'].includes(phase)).map(x=>`<p>${esc(x)}</p>`).join('')}${phase==='end'?'<hr>CPU DECK<br>'+s.originalCPU.map(c=>esc(c.Name)+' / '+esc(c.Card_ID)+' / '+names[c.slot]).join('<br>'):''}</details><button onclick="returnToBuilder()">デッキ構築へ</button><button onclick="reloadGame()">リロード</button>${matchups()}<button onclick="toggleBGM(this)">${bgmOn?'BGM ON':'BGM OFF'}</button><button onclick="toggleSE(this)">${muted?'SE OFF':'SE ON'}</button></div></details></nav></div>`;fadeCommand(previousCommand,commandRect)}
 let muted=false,ac;try{muted=localStorage.getItem('xgear-se')==='off'}catch(e){}
 function toggleSE(el){muted=!muted;try{localStorage.setItem('xgear-se',muted?'off':'on')}catch(e){}el.textContent=muted?'SE OFF':'SE ON';if(!muted)sound(520)}
 function sound(f=440,d=.09){if(muted)return;try{ac??=new (window.AudioContext||window.webkitAudioContext)();ac.resume();let o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.setValueAtTime(f,ac.currentTime);o.frequency.exponentialRampToValueAtTime(Math.max(40,f*.55),ac.currentTime+d);g.gain.setValueAtTime(.09,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
@@ -553,134 +659,150 @@ function decorate(html){let n=0;return html.replace(/(<div class="placed battlep
 function commit(){if(phase!=='result')return;if(state.round===5){finishCommit();return}phase='moving';render();let els=document.querySelectorAll('.battlepiece'),mat=document.querySelector('.mat');els.forEach((e,j)=>{let [x,y]=usedPositions()[j][state.round];let rot=(j?180:0)+(pending.w===j?0:90);e.style.transition='left .3s ease, top .3s ease, width .3s ease, transform .3s ease';requestAnimationFrame(()=>requestAnimationFrame(()=>{e.style.left=x+'%';e.style.top=y+'%';if(phone)e.style.width='12.7%';e.style.setProperty('--rot',rot+'deg')}))});sound(240);setTimeout(()=>{if(phase==='moving')finishCommit()},330)}
 
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-let dragGhost=null,dragMode=null,dragIndex=null;
-function dragOver(e,shield){e.preventDefault();e.dataTransfer.dropEffect='move';let mode=shield?'shield':'normal';if(dragMode!==mode){dragMode=mode;fx('switch')}document.querySelectorAll('.dropzone').forEach(z=>z.classList.toggle('hot',z===e.currentTarget));if(dragGhost)dragGhost.classList.toggle('horizontal',shield)}
-function dragLeave(e){e.currentTarget.classList.remove('hot');dragMode=null;if(dragGhost)dragGhost.classList.remove('horizontal')}
-document.addEventListener('dragover',e=>{if(dragGhost){dragGhost.style.left=e.clientX+'px';dragGhost.style.top=e.clientY+'px'}});
 function publicCPU(s){let used=s.results.map(r=>r.b.c),ds=used.filter(c=>c.Card_Type==='DS').length;return `CPU COST ${cost(s.originalCPU)} / LEFT ${cost(s.originalCPU)-cost(used)} · ${attrs.map(a=>{let n=2-used.filter(c=>c.Card_Type!=='DS'&&c.Attribute===a).length;return a+':'+(ds?Math.max(0,n-ds)+'–'+n:n)}).join(' / ')}`}
 function fx(kind){let tones={start:[220,330,550],flip:[180,390],grab:[280],switch:[850],set:[120,230],buff:[460,690],ps:[880,1250],shield:[180,620,980],gk:[210,950,1400],sb:[140,780],break:[95,1250,420,190],clash:[65,130,270],victory:[440,550,660,880],end:[260,180]};(tones[kind]||[350]).forEach((f,i)=>setTimeout(()=>sound(f,.09),i*45))}
 let lastHover=null,lastHoverAt=0;document.addEventListener('pointerover',e=>{let el=e.target.closest('.handcard,.gear');if(!el||el.contains(e.relatedTarget)||el===lastHover&&performance.now()-lastHoverAt<90)return;lastHover=el;lastHoverAt=performance.now();if(phase==='build'||phase==='choose'){sound(650+Math.random()*220,.035);setTimeout(()=>sound(260+Math.random()*100,.025),18)}});
 
 
-let touchDrag=null,suppressTouchClickUntil=0;
-let commandPress=null,commandClick=null;
-document.addEventListener('pointerdown',event=>{
-  commandClick=null;
-  const button=event.target.closest('.command button');
-  commandPress=button&&!button.disabled&&event.pointerType==='touch'&&event.isPrimary
-    ? {button,id:event.pointerId,x:event.clientX,y:event.clientY}:null;
-},true);
-function startTouch(event,index){
-  if(event.pointerType==='mouse'||!event.isPrimary||event.button!==0||!['choose','set'].includes(phase))return;
-  resetTouch();
-  const button=event.currentTarget;
-  const drag={id:event.pointerId,index,button,x:event.clientX,y:event.clientY,holding:false,timer:null};
-  touchDrag=drag;
-  drag.timer=setTimeout(()=>{
-    clearTimeout(drag.timer);
-    drag.timer=null;
-    const card=state?.hands[0][index];
-    if(touchDrag!==drag||!card||!button.isConnected)return;
-    try{button.setPointerCapture(drag.id)}catch{resetTouch();return}
-    document.querySelectorAll('.dragghost').forEach(el=>el.remove());
-    drag.holding=true;
-    const arena=button.closest('.arena');
-    arena.classList.add('dragging');
-    arena.classList.toggle('shieldable',card.Ability==='S');
-    dragGhost=document.createElement('div');
-    dragGhost.className='dragghost';
-    dragGhost.innerHTML=art(card);
-    document.body.append(dragGhost);
-    fx('grab');
-    aimTouch(drag.x,drag.y);
-  },180);
+const dragThreshold=8;
+const battleControl='button, select, input, a, details, [onclick], .hand, .placed, .tokens, .command, dialog';
+let gesture=null,ghost=null,dropMode=null,suppressClickUntil=0;
+let displayedPhase,phaseOpenedAt=0;
+
+function trackPhase(){
+  if(displayedPhase===phase)return;
+  displayedPhase=phase;
+  phaseOpenedAt=performance.now();
 }
-function aimTouch(x,y){
-  if(!dragGhost)return null;
-  dragGhost.style.left=x+'px';
-  dragGhost.style.top=(y-32)+'px';
+function advanceBattle(){
+  if(phase==='ready')reveal();
+  else if(phase==='result'&&performance.now()-phaseOpenedAt>=450)commit();
+}
+function resetBattleInput(){
+  const active=gesture;
+  gesture=null;
+  ghost?.remove();
+  ghost=null;
+  dropMode=null;
+  active?.card?.closest('.handcard')?.classList.remove('drag-source');
+  const arena=document.querySelector('.arena');
+  arena?.classList.remove('dragging','shieldable');
+  arena?.querySelectorAll('.dropzone.hot').forEach(zone=>zone.classList.remove('hot'));
+  if(active?.dragging)suppressClickUntil=performance.now()+500;
+  if(active?.card?.hasPointerCapture(active.id)){
+    try{active.card.releasePointerCapture(active.id)}catch{}
+  }
+}
+function startDrag(active){
+  const card=state?.hands[0][active.index];
+  if(!card||!active.card.isConnected||phase!==active.phase)return false;
+  try{active.card.setPointerCapture(active.id)}catch{resetBattleInput();return false}
+  active.dragging=true;
+  const rect=active.card.getBoundingClientRect();
+  const arena=active.card.closest('.arena');
+  arena.classList.add('dragging');
+  arena.classList.toggle('shieldable',card.Ability==='S');
+  active.card.closest('.handcard').classList.add('drag-source');
+  ghost=document.createElement('div');
+  ghost.className='dragghost';
+  ghost.style.width=rect.width+'px';
+  ghost.innerHTML=art(card);
+  document.body.append(ghost);
+  fx('grab');
+  return true;
+}
+function aimDrag(x,y){
+  ghost.style.left=x+'px';
+  ghost.style.top=(gesture.type==='mouse'?y:y-32)+'px';
   const zone=document.elementFromPoint(x,y)?.closest('.dropzone');
   document.querySelectorAll('.dropzone').forEach(el=>el.classList.toggle('hot',el===zone));
   const mode=zone?.classList.contains('shielddrop')?'shield':zone?'normal':null;
-  if(mode&&mode!==dragMode)fx('switch');
-  dragMode=mode;
-  dragGhost.classList.toggle('horizontal',mode==='shield');
+  if(mode&&mode!==dropMode)fx('switch');
+  dropMode=mode;
+  ghost.classList.toggle('horizontal',mode==='shield');
   return mode;
 }
-function resetTouch(){
-  const drag=touchDrag;
-  touchDrag=null;
-  clearTimeout(drag?.timer);
-  if(drag?.holding)suppressTouchClickUntil=performance.now()+400;
-  dragEnd();
-  document.querySelectorAll('.dragghost').forEach(el=>el.remove());
-  if(drag?.button.hasPointerCapture(drag.id)){
-    try{drag.button.releasePointerCapture(drag.id)}catch{}
-  }
-}
+document.addEventListener('pointerdown',event=>{
+  if(!event.isPrimary||event.button!==0)return;
+  resetBattleInput();
+  suppressClickUntil=0;
+  const target=event.target;
+  if(!target.closest('.arena'))return;
+  const card=target.closest('[data-drag-card]:enabled');
+  const touchButton=event.pointerType!=='mouse'?target.closest('button:enabled'):null;
+  const blank=!target.closest(battleControl);
+  const hand=target.matches('.hand')?target:null;
+  if(!card&&!touchButton&&!blank&&!hand)return;
+  gesture={id:event.pointerId,x:event.clientX,y:event.clientY,type:event.pointerType,
+    phase,card,button:touchButton,blank,hand,index:Number(card?.closest('.handcard').dataset.index),
+    dragging:false,moved:false,guard:performance.now()-phaseOpenedAt>=450};
+},true);
 document.addEventListener('pointermove',event=>{
-  const drag=touchDrag;
-  if(!drag||event.pointerId!==drag.id)return;
-  if(drag.holding)aimTouch(event.clientX,event.clientY);
-  else if(Math.hypot(event.clientX-drag.x,event.clientY-drag.y)>10){
-    suppressTouchClickUntil=performance.now()+400;
-    resetTouch();
-  }
+  const active=gesture;
+  if(!active||event.pointerId!==active.id)return;
+  if(Math.hypot(event.clientX-active.x,event.clientY-active.y)>=dragThreshold)active.moved=true;
+  if(!active.dragging&&active.card&&active.moved&&!startDrag(active))return;
+  if(active.dragging)aimDrag(event.clientX,event.clientY);
 });
 document.addEventListener('pointerup',event=>{
-  if(commandPress?.id===event.pointerId){
-    const {button,x,y}=commandPress;
-    commandPress=null;
-    if(button.isConnected&&!button.disabled&&button.contains(document.elementFromPoint(event.clientX,event.clientY))&&
-        Math.hypot(x-event.clientX,y-event.clientY)<12){
-      commandClick={x:event.clientX,y:event.clientY,until:performance.now()+500};
-      button.click();
-      return;
-    }
+  const active=gesture;
+  if(!active||event.pointerId!==active.id)return;
+  const samePhase=active.phase===phase;
+  const target=document.elementFromPoint(event.clientX,event.clientY);
+  const mode=active.dragging&&samePhase?aimDrag(event.clientX,event.clientY):null;
+  resetBattleInput();
+  if(!samePhase)return;
+  if(active.dragging){
+    const c=state?.hands[0][active.index];
+    if(!mode||!c){if(phase==='set')cancelPick();return}
+    const origin=active.card.querySelector('.art')?.getBoundingClientRect();
+    pick={c,shield:false,ps:0};
+    phase='set';
+    setGear(mode==='shield',origin);
+    return;
   }
-  const drag=touchDrag;
-  if(!drag||event.pointerId!==drag.id)return;
-  const mode=drag.holding?aimTouch(event.clientX,event.clientY):null;
-  resetTouch();
-  const c=state?.hands[0][drag.index];
-  if(!mode||!c||!['choose','set'].includes(phase))return;
-  pick={c,shield:false,ps:0};
-  phase='set';
-  setGear(mode==='shield');
+  if(active.moved||Math.hypot(event.clientX-active.x,event.clientY-active.y)>=dragThreshold){
+    suppressClickUntil=performance.now()+500;
+    return;
+  }
+  if(active.button?.contains(target)&&!active.button.disabled){
+    suppressClickUntil=performance.now()+500;
+    active.button.click();
+  }else if(active.hand&&target===active.hand&&phase==='choose'&&active.type!=='mouse'){
+    active.hand.classList.toggle('touch-open');
+  }else if(active.blank&&target?.closest('.arena')&&!target.closest(battleControl)){
+    suppressClickUntil=performance.now()+500;
+    document.querySelector('.hand.touch-open')?.classList.remove('touch-open');
+    if(phase==='set')cancelPick();
+    else if(phase!=='result'||active.guard)advanceBattle();
+  }
 });
-for(const type of ['pointercancel','lostpointercapture']){
-  document.addEventListener(type,event=>{
-    if(event.pointerId===touchDrag?.id)resetTouch();
-    if(event.pointerId===commandPress?.id)commandPress=null;
-  });
-}
-window.addEventListener('resize',()=>{if(touchDrag||dragGhost)resetTouch()});
-window.addEventListener('blur',resetTouch);
-window.addEventListener('pagehide',resetTouch);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)resetTouch()});
+document.addEventListener('pointercancel',event=>{
+  if(event.pointerId===gesture?.id)resetBattleInput();
+});
+document.addEventListener('lostpointercapture',event=>{
+  // A touch can implicitly capture on the artwork before the button takes over.
+  if(event.pointerId===gesture?.id&&event.target===gesture.card)resetBattleInput();
+});
+for(const type of ['resize','blur','pagehide'])window.addEventListener(type,resetBattleInput);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)resetBattleInput()});
 document.addEventListener('contextmenu',event=>{
   if(event.target.closest('img,.art,.handcard,.gear-cell'))event.preventDefault();
 });
-document.addEventListener('dragstart',event=>{if(event.target.matches('img'))event.preventDefault()});
+document.addEventListener('dragstart',event=>{
+  if(event.target.closest('img,.handcard,.art'))event.preventDefault();
+});
 document.addEventListener('click',event=>{
-  if(event.isTrusted&&event.detail&&commandClick&&performance.now()<commandClick.until&&
-      Math.hypot(event.clientX-commandClick.x,event.clientY-commandClick.y)<12){
-    commandClick=null;
+  if(event.isTrusted&&event.detail&&performance.now()<suppressClickUntil&&event.target.closest('.arena')){
     event.preventDefault();
     event.stopImmediatePropagation();
-    return;
-  }
-  if(event.detail&&event.pointerType!=='mouse'&&performance.now()<suppressTouchClickUntil&&
-      event.target.closest('.handcard')){
-    event.preventDefault();
-    event.stopPropagation();
     return;
   }
   if(!event.target.closest('.hand'))document.querySelector('.hand.touch-open')?.classList.remove('touch-open');
 },true);
 
 const savePrefix='xgear:'+new URL('./',location.href).pathname+':';
-let savedMatch=null,deckMenuOpen=false;
+let savedMatch=null,deckMenuOpen=true;
 function loadSave(key,fallback){
   try{return JSON.parse(localStorage.getItem(savePrefix+key))??fallback}catch{return fallback}
 }
@@ -784,7 +906,7 @@ function resumeBattle(){
   if(enemy)enemy.c=state.hands[1].find(c=>c.Card_ID===enemy.c.Card_ID)||enemy.c;
   if(phase==='moving'){finishCommit();return}
   if(phase==='intro'||phase==='primeintro'){next();return}
-  if(phase==='rolling')phase=state.retry.some(Boolean)?'retry':'result';
+  if(phase==='rolling'||(phase==='retry'&&!state.retry[0])){settleReveal();return}
   render();
 }
 // Original provisional synth loop, unlocked by user interaction.
